@@ -48,7 +48,7 @@ AIhome/
 
 ## 关于源码能否直接运行
 
-不能。原项目是 **Muse Space（TypeScript 运行时）** 应用，依赖平台提供的 `@hatch/space-sdk`（数据库 `ctx.db`、推理 `ctx.inference`、前端打包与 RPC 传输），`package.json` 里还有多个指向本机路径的 `file:` 依赖。`source/` 仅用于留档、审查与二次开发参考；要移植到自有服务器，需要替换数据库、推理、RPC 与鉴权四层，业务逻辑（`server/src/actions.ts`）与界面（`client/src/`）可基本复用。详见报告"工程评价"一节。
+不能。原项目是 **Muse Space（TypeScript 运行时）** 应用，依赖平台提供的 `@hatch/space-sdk`（数据库 `ctx.db`、推理 `ctx.inference`、前端打包与 RPC 传输），`package.json` 里还有多个指向本机路径的 `file:` 依赖。根目录源码仅用于留档、审查与二次开发参考；要移植到自有服务器，需要替换数据库、推理、RPC 与鉴权四层，业务逻辑（`server/src/actions.ts`）与界面（`client/src/`）可基本复用。详见报告"工程评价"一节。
 
 ## 备注
 
