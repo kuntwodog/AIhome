@@ -1,0 +1,8 @@
+{
+  "description": "3 层 AI 别墅精细 3D 工作台：花园泳池露台，每部门独立办公室，老板顶层办公室旁是秘书台。老板只发布项目，秘书自动分配、各 AI 组通过 API 完成子任务、汇总审核，审核不过自动返工补全，通过后交付老板。老板可一键打包下载完整源码 ZIP（前端、后端、数据库结构、部署说明），每个项目也可打包下载需求、分配、成果、审核与报告。",
+  "entry": "client/dist/index.html",
+  "name": "AI 别墅工作台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-xie-zi-lou-gong-zuo-tai"
+}
